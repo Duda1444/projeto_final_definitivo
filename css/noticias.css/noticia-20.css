@@ -15,31 +15,61 @@ body {
 }
 
 header {
-  background-color: #003366;
-  padding: 15px 30px;
-  display: flex;
-  align-items: center;
-  gap: 15px;
+    display: flex;
+    align-items: center;
+    background-color: #003366;
+    padding: 25px;
 }
-
+header a {
+    color: #ffffff;
+    text-decoration: none;
+}
 .icone-livros {
-  font-size: 28px;
+    font-size: 38px;
+    line-height: 1;
+    margin-right: 14px;
 }
-
 .btn {
-  color: #ffffff;
-  text-decoration: none;
-  font-weight: bold;
-  padding: 8px 18px;
-  border-radius: 6px;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    margin-right: 10px;
 }
-
+.btn:hover {
+    opacity: 0.50;
+}
 .sesi {
-  background-color: #e30613;
+    background-color: #e30613;
 }
-
 .senai {
-  background-color: #0066b3;
+    background-color: #005ca9;
+}
+.tag {
+    margin-left: auto;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+}
+.voltar {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 20px;
+    padding: 8px 14px;
+    border: 1px solid #ffffff;
+    border-radius: 6px;
+}
+.voltar:hover {
+    opacity: 0.8;
 }
 
 header nav {

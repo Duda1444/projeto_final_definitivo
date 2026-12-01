@@ -6,27 +6,19 @@
 
 header {
     display: flex;
+    align-items: center;
     background-color: #003366;
     padding: 25px;
-    align-items: center;
-    position: relative;
 }
-
 header a {
     color: #ffffff;
     text-decoration: none;
 }
-
-header nav {
-    margin-left: auto;
-}
-
 .icone-livros {
     font-size: 38px;
     line-height: 1;
     margin-right: 14px;
 }
-
 .btn {
     color: #ffffff;
     font-family: Arial, sans-serif;
@@ -37,22 +29,37 @@ header nav {
     border-radius: 6px;
     margin-right: 10px;
 }
-
+.btn:hover {
+    opacity: 0.50;
+}
 .sesi {
     background-color: #e30613;
 }
-
 .senai {
     background-color: #005ca9;
 }
-
-.link {
-    font-size: 16px;
-    margin-right: 25px;
-}
-
-.inicio {
+.tag {
     margin-left: auto;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+}
+.voltar {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 20px;
+    padding: 8px 14px;
+    border: 1px solid #ffffff;
+    border-radius: 6px;
+}
+.voltar:hover {
+    opacity: 0.8;
 }
 
 body {
