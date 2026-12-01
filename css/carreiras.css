@@ -3,9 +3,12 @@
     padding: 0;
     box-sizing: border-box;
 }
+html {
+    scroll-behavior: smooth;
+}
 
 body {
-    background-color: #f7f7f7f7;
+    background-color: #f7f7f7;
     font-family:Arial, sans-serif;
     color:#1f2937;
     line-height: 1.5;
@@ -13,30 +16,20 @@ body {
 
 header {
     display: flex;
-    background-color: #003366;
-    padding: 16px;
+    flex-wrap: wrap;
     align-items: center;
-    position: relative;
-    gap:16px;
+    background-color: #003366;
+    padding: 25px;
 }
-
-
 header a {
     color: #ffffff;
     text-decoration: none;
 }
-
-header nav {
-    margin-left: auto;
-}
-
-
-.icone-figurinha {
+.icone-livros {
     font-size: 38px;
     line-height: 1;
     margin-right: 14px;
 }
-
 .btn {
     color: #ffffff;
     font-family: Arial, sans-serif;
@@ -47,40 +40,38 @@ header nav {
     border-radius: 6px;
     margin-right: 10px;
 }
-
+.btn:hover {
+    opacity: 0.50;
+}
 .sesi {
     background-color: #e30613;
 }
-
 .senai {
     background-color: #005ca9;
 }
-
-.link {
-    font-size: 16px;
-    margin-right: 25px;
-}
-
-.inicio {
+.tag {
     margin-left: auto;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.2px;
 }
-#slogan {
-    background-color: #005ca9;
-    color: #F8FAFC;;
-    padding: 40px 25px;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 15px;
-    border-bottom: 4px solid #06B6D4;
+.voltar {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 20px;
+    padding: 8px 14px;
+    border: 1px solid #ffffff;
+    border-radius: 6px;
 }
-
-#slogan h1 {
-    font-size: 36px;
-    margin: 10px 0;
-    color: #F8FAFC;
-    text-transform: uppercase;
+.voltar:hover {
+    opacity: 0.8;
 }
-
 .conteudo-principal {
     max-width: 1200px;
     margin: 0 auto;
@@ -95,13 +86,15 @@ header nav {
     border-radius:14px;
     border-bottom: 4px solid #06B6D4;
     margin-bottom: 36px;
+
 }
 
 .hero-conteudo {
     max-width: 780px;
+    
 }
 
-.texto-pequeno {
+.texto_pequeno {
     font-size: 12px;
     font-weight: bold;
     text-transform: uppercase;
