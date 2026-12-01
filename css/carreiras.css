@@ -134,8 +134,148 @@ header nav {
     border-radius: 8px;
 }
 
-article {
-    display: flex;
-    gap: 1.25rem;
-    justify-content: start;
+.btn-destaque:hover {
+    background-color:#22d3ee;
 }
+
+.secao-carreiras {
+    padding-top: 8px;
+}
+
+.tag-secao {
+    font-size: 13px;
+    font-weight: bold;
+    color:#1d315a;
+    margin-bottom: 6px;
+}
+
+#carreiras h2 {
+    font-size: 28px;
+    text-transform: uppercase;
+    color:#5e6d8b;
+    margin-bottom: 8px;
+}
+.descricao-secao {
+    max-width: 760px;
+    color: #4b5563;
+    font-size: 15px;
+
+}
+
+.grid-cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.card-carreira{
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-top: 4px solid #1d315a;
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+
+
+.card-topo h3 {
+    font-size: 20px;
+    color: #1d1153;
+    margin-bottom: 10px;
+}
+
+.cabecalho-secao{
+    margin-bottom: 24px;
+}
+
+.descricao {
+    font-size: 14px;
+    color: #374151;
+}
+
+.card-base {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border-top: 1px solid #e5e7eb;
+    padding-top: 14px;
+}
+
+.titulo-materias {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #4b5563;
+    margin-bottom: 8px;
+}
+
+.card-materias article,
+.lista-materias {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap:10px;
+    margin-top:8px;
+}
+
+.lista-materias p{
+    font-size: 13px;
+    color: #374151;
+    font-weight: bold;
+    background-color: #e0f2fe;
+    padding: 5px 10px;
+    border-radius: 999px;
+    margin:0;
+}
+.tags-materias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags-materias span {
+    font-size: 12px;
+    font-weight: bold;
+    background-color: #e0f2fe;
+    color: #075985;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+.btn-detalhes {
+    background-color: #1d315a;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 14px;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-detalhes:hover {
+    background-color: #2b467e;
+}
+
+.rodape-secao {
+    margin-top: 32px;
+}
+
+.btn-topo {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    color: #1d315a;
+    padding: 8px 14px;
+    border: 1px solid #1d315a;
+    border-radius: 8px;
+}
+
+
