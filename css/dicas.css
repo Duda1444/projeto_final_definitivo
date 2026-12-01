@@ -1,100 +1,75 @@
-.cabecalho {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 16px 32px;
-    background-color: #1e3a8a;
-}
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #f1f5f9;
-    color: #1e293b;
-}
-
-
 header {
     display: flex;
     align-items: center;
-    gap: 24px;
-    padding: 32px;
-    background-color: #1e3a8a;
-}
-
-
-
-header h1 {
-    flex: 1;
-    margin: 0;
-    font-size: 24px;
-    color: #ffffff;
+    background-color: #003366;
+    padding: 25px;
 }
 
 
 header a {
     color: #ffffff;
-    font-weight: bold;
     text-decoration: none;
 }
 
-.logo {
+
+.icone-livros {
+    font-size: 38px;
+    line-height: 1;
+    margin-right: 14px;
+}
+
+
+.btn {
     color: #ffffff;
-    font-size: 24px;
+    font-family: Arial, sans-serif;
     font-weight: bold;
+    font-size: 20px;
     text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    margin-right: 10px;
 }
 
 
-.menu {
-    display: flex;
-    gap: 24px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
+.btn:hover {
+    opacity: 0.50;
 }
-
-
-.menu a {
-    color: #ffffff;
-    text-decoration: none;
-    font-family: sans-serif;
-    background-color: rgb(106, 120, 192);
-    padding: 5px;
-    border-radius: 5px;
-}
-
-
-.menu a:hover {
-    color: #a7e69f;
-    text-decoration: underline;
-    opacity: 0.75;
-}
-
-
-.Escola2 {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-#SESI {
+.sesi {
     background-color: #e30613;
-    margin: 0;
 }
 
 
-#SENAI {
+.senai {
     background-color: #005ca9;
-    margin: 0;
 }
 
-.Escola {
+
+.tag {
+    margin-left: auto;
     color: #ffffff;
-    font-size: 24px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 12px;
     font-weight: bold;
-    text-decoration: none;
-    padding: 5px;
-    border-radius: 5px;
+    letter-spacing: 1.2px;
+}
+
+
+.voltar {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 20px;
+    padding: 8px 14px;
+    border: 1px solid #ffffff;
+    border-radius: 6px;
+}
+
+
+.voltar:hover {
+    opacity: 0.8;
 }
 
 h1, #intro {
