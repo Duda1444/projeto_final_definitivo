@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f7f7f7f7;
+    font-family:Arial, sans-serif;
+    color:#1f2937;
+    line-height: 1.5;
+}
+
+header {
+    display: flex;
+    background-color: #003366;
+    padding: 16px;
+    align-items: center;
+    position: relative;
+    gap:16px;
+}
+
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+header nav {
+    margin-left: auto;
+}
+
+
+.icone-figurinha {
+    font-size: 38px;
+    line-height: 1;
+    margin-right: 14px;
+}
+
+.btn {
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    margin-right: 10px;
+}
+
+.sesi {
+    background-color: #e30613;
+}
+
+.senai {
+    background-color: #005ca9;
+}
+
+.link {
+    font-size: 16px;
+    margin-right: 25px;
+}
+
+.inicio {
+    margin-left: auto;
+}
+#slogan {
+    background-color: #005ca9;
+    color: #F8FAFC;;
+    padding: 40px 25px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    border-bottom: 4px solid #06B6D4;
+}
+
+#slogan h1 {
+    font-size: 36px;
+    margin: 10px 0;
+    color: #F8FAFC;
+    text-transform: uppercase;
+}
+
+.conteudo-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 20px 48px;
+}
+
+
+#slogan.hero{
+    background-color: #003366;
+    color:white;
+    padding: 40px 32px;
+    border-radius:14px;
+    border-bottom: 4px solid #06B6D4;
+    margin-bottom: 36px;
+}
+
+.hero-conteudo {
+    max-width: 780px;
+}
+
+.texto-pequeno {
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing:0.6px;
+    color:#67e8f9;
+}
+
+
+#slogan h1 {
+    font-size:30px;
+    line-height:1.2;
+    text-transform:uppercase;
+    margin-bottom: 14px;
+    color:#ffffff;
+}
+
+.subtitulo{
+    font-size: 15px;
+    color:#e2e8f0;
+    margin-bottom: 24px;
+}
+
+.btn-destaque {
+    display:inline-block;
+    background-color: #06b6d4;
+    color:#082f49;
+    font-weight:bold;
+    text-decoration:none;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+
+article {
+    display: flex;
+    gap: 1.25rem;
+    justify-content: start;
+}
