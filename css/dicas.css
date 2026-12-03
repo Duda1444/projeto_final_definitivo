@@ -1,138 +1,168 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #eef3f8;
+    color: #172b4d;
+    font-family: Arial, sans-serif;
+}
+
 header {
     display: flex;
     align-items: center;
+    gap: 12px;
     background-color: #003366;
-    padding: 25px;
+    padding: 18px 4%;
 }
-
 
 header a {
     color: #ffffff;
     text-decoration: none;
 }
 
-
 .icone-livros {
-    font-size: 38px;
+    font-size: 32px;
     line-height: 1;
-    margin-right: 14px;
+    margin-right: 4px;
 }
-
 
 .btn {
     color: #ffffff;
-    font-family: Arial, sans-serif;
     font-weight: bold;
-    font-size: 20px;
+    font-size: 16px;
     text-decoration: none;
     padding: 12px 24px;
-    border-radius: 6px;
-    margin-right: 10px;
+    border-radius: 10px;
 }
 
-
-.btn:hover {
-    opacity: 0.50;
+.btn:hover,
+.voltar:hover {
+    opacity: 0.8;
 }
+
 .sesi {
     background-color: #e30613;
 }
-
-
+.sesi:hover {
+    opacity: 0.5;
+}
 .senai {
     background-color: #005ca9;
 }
-
+.senai:hover {
+    opacity: 0.5;
+}
 
 .tag {
     margin-left: auto;
     color: #ffffff;
     background-color: rgba(255, 255, 255, 0.12);
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    padding: 8px 16px;
-    border-radius: 50px;
-    font-size: 12px;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-size: 13px;
     font-weight: bold;
-    letter-spacing: 1.2px;
+    letter-spacing: 1px;
 }
-
 
 .voltar {
     color: #ffffff;
+    background-color: #004477;
     font-size: 15px;
     font-weight: bold;
-    margin-left: 20px;
-    padding: 8px 14px;
-    border: 1px solid #ffffff;
-    border-radius: 6px;
+    padding: 10px 16px;
+    border-radius: 8px;
 }
 
-
-.voltar:hover {
-    opacity: 0.8;
-}
-
-h1, #intro {
-    color:rgb(0, 51, 102);
-    
+main {
+    width: 100%;
+    padding: 32px 4% 48px;
 }
 
 #intro2 {
     text-align: center;
-    margin-bottom: 20px;
-    background-color: #f2f2f2;
-    margin-top: -20px;
-    
+    margin: 0 auto 28px;
 }
 
-#intro2 h1, #intro2 p {
-    margin-right: 70px;
-}
-#dicas_biologia, #dicas_fisica {
-    margin-bottom: 20px;
-    background-color: #96cef8;
-        padding: 10px;
-        border-radius: 10px;
-   
+h1,
+#intro {
+    color: #003366;
 }
 
-#dicas_biologia {
-    margin-right: 10px;
+#intro2 h1 {
+    margin: 0 0 8px;
 }
 
-#dicas_fisica {
-    margin-left: 10px;
-    
+#intro2 p {
+    margin: 0;
 }
-
 
 #dicas_gerais {
     display: flex;
-    margin: 10px;
-
+    flex-direction: column;
+    gap: 24px;
 }
 
-footer {
-    background-color: #003366;
-    color: #ffffff;
-    text-align: center;
-    padding: 10px;
+.materia {
+    background-color: #ffffff;
+    border-left: 6px solid #243f91;
+    border-radius: 10px;
+    padding: 28px;
+}
 
+.materia h2 {
+    color: #203d8a;
+    margin: 0 0 18px;
+}
+
+.materia h3 {
+    color: #203d8a;
+    margin: 24px 0 8px;
+}
+
+.materia h4 {
+    font-weight: normal;
+    margin: 0 0 16px;
+}
+
+.cards-dicas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.card-dica {
+    display: flex;
+    background-color: #eff6ff;
+    border-radius: 10px;
+    padding: 18px;
+    box-shadow: 0 2px 6px #00000029;
+}
+
+.card-dica p {
+    margin: 0;
+    line-height: 1.55;
+}
+
+.card-dica strong {
+    color: #203d8a;
 }
 
 img {
-    height: 200px;
-    justify-content: space-between;
+    display: block;
     width: 300px;
     max-width: 100%;
-    margin-left: 130px;
+    height: 200px;
+    object-fit: cover;
+    margin: 24px auto 0;
     border-radius: 10px;
 }
 
-footer span {
-     margin-right: 70px;
+footer {
+    background-color: #243f91;
+    color: #ffffff;
+    text-align: center;
+    padding: 24px 12px;
 }
 
-#img_fis {
-    margin-top: 40px; 
-}
