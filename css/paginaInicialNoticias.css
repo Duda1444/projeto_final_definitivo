@@ -157,13 +157,6 @@ header a {
     transform: scale(1.02);
 }
 
-.data {
-    font-size: 12px;
-    font-weight: bold;
-    color: #64748b;
-    margin-bottom: 10px;
-}
-
 .card-noticia h3 {
     font-size: 20px;
     margin-bottom: 10px;
