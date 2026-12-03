@@ -211,3 +211,8 @@ body {
 .rodape p {
     margin-bottom: 6px;
 }
+
+p a {
+    color: #ffffff;
+    text-decoration: underline;
+}
