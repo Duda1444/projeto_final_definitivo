@@ -85,13 +85,15 @@ header {
 
 main {
   flex: 1;
+  background-color: #f9ccf9;
 }
 
 
 .cabecalho-tema {
-  background-color: #d7b5de;
+  background-color: #ffffff;
   text-align: center;
   padding: 60px 24px 50px;
+  border-bottom: 4px solid #963996;
 }
 
 
@@ -160,6 +162,12 @@ main {
   height: 340px;
   border-radius: 14px;
   object-fit: cover;
+  border: 3px solid #005ca9
+}
+
+.card noticia p {
+    font-size: 17px;
+    color: #3333;
 }
 
 
@@ -168,5 +176,4 @@ footer {
   color: #ffffff;
   text-align: center;
   padding: 24px;
-  font-size: 14px;
 }
