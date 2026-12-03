@@ -271,4 +271,129 @@ header a {
     border-radius: 8px;
 }
 
+.secao-projeto-vida {
+    background-color: #FFFFFF;
+    padding: 5rem 1.5rem;
+    border-top: 1px solid #E2E8F0;
+    border-bottom: 1px solid #E2E8F0;
+}
 
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.cabecalho-central {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 3.5rem auto;
+}
+
+.badge-secao {
+    display: inline-block;
+    background-color: #FFEDD5;
+    color: #C2410C;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    margin-bottom: 0.75rem;
+}
+
+.cabecalho-central h2 {
+    font-size: 2.25rem;
+    color: #0F172A;
+    margin-bottom: 1rem;
+}
+
+.cabecalho-central p {
+    color: #475569;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+/* Grade Responsiva de 3 Colunas */
+.grid-etapas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.75rem;
+}
+
+.card-etapa {
+    background-color: #FAF8F5;
+    border: 1px solid #E2E8F0;
+    border-radius: 20px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-etapa:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.08);
+}
+
+.etapa-topo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+}
+
+.numero-etapa {
+    background-color: #0F172A;
+    color: #FFFFFF;
+    font-weight: 800;
+    font-size: 0.85rem;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.serie-etapa {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #D95D39;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.card-etapa h3 {
+    font-size: 1.3rem;
+    color: #0F172A;
+    margin-bottom: 0.75rem;
+    line-height: 1.3;
+}
+
+.card-etapa p {
+    color: #475569;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+}
+
+.lista-pratica {
+    list-style: none;
+    padding: 1.25rem 0 0 0;
+    margin: auto 0 0 0; /* Alinha a lista sempre na base do card */
+    border-top: 1px solid #E2E8F0;
+}
+
+.lista-pratica li {
+    position: relative;
+    padding-left: 1.5rem;
+    font-size: 0.9rem;
+    color: #1E293B;
+    margin-bottom: 0.65rem;
+    line-height: 1.4;
+}
+
+footer span {
+    margin-right: 70px;
+}
