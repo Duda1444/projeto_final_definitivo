@@ -158,6 +158,7 @@
                         </div>
                         </div>
                 </article>
+            </div>
                 
                 <div class="rodape-secao">
                     <a href="#topo" class="btn-topo">⬆ Voltar para o Início</a>
@@ -183,9 +184,9 @@
                         Mapeamento de interesses, valores pessoais e estilos de aprendizagem. Primeiras oficinas de investigação de talentos e hábitos de estudo.
                     </p>
                     <ul class="lista-pratica">
-                        <li>✅Oficinas de autoconhecimento</li>
-                        <li>✅Feira de Ciências e experimentos</li>
-                        <li>✅Roda de conversa com profissionais</li>
+                        <li>✅ Oficinas de autoconhecimento</li>
+                        <li>✅ Feira de Ciências e experimentos</li>
+                        <li>✅ Roda de conversa com profissionais</li>
                     </ul>
                 </article>
                 
@@ -201,9 +202,9 @@
                         Contato com diferentes campos do saber através de eletivas práticas, feiras de profissões e rodas de conversa com profissionais convidados.
                     </p>
                     <ul class="lista-pratica">
-                    <li>✅Escolha de trilhas e eletivas</li>
-                    <li>✅Visitas técnicas a universidades</li>
-                    <li>✅Testes de perfil e habilidades</li>
+                    <li>✅ Escolha de trilhas e eletivas</li>
+                    <li>✅ Visitas técnicas a universidades</li>
+                    <li>✅ Testes de perfil e habilidades</li>
                     </ul>
                 </article>
 
@@ -217,9 +218,9 @@
                         Orientação vocacional individual com psicólogos educacionais, visitas técnicas a universidades e desenvolvimento de projetos de iniciação científica.
                     </p>
                     <ul class="lista-pratica">
-                        <li>✅Olimpíadas (OBB, OBF e OBQ)</li>
-                        <li>✅Mentoria vocacional individual</li>
-                        <li>✅Simulados diagnósticos seriados</li>
+                        <li>✅ Olimpíadas (OBB, OBF e OBQ)</li>
+                        <li>✅ Mentoria vocacional individual</li>
+                        <li>✅ Simulados diagnósticos seriados</li>
                     </ul>
                 </article>
                 
@@ -233,22 +234,60 @@
                     Planejamento focado para ENEM, vestibulares de alta concorrência e processos internacionais, aliado a suporte emocional contínuo.
                     </p>
                     <ul class="lista-pratica">
-                        <li>✅Acompanhamento de inscrições (SISU/Fuvest)</li>
-                        <li>✅Revisões específicas por carreira</li>
-                        <li>✅Suporte para intercâmbio e bolsas</li>
+                        <li>✅ Acompanhamento de inscrições (SISU/Fuvest)</li>
+                        <li>✅ Revisões específicas por carreira</li>
+                        <li>✅ Suporte para intercâmbio e bolsas</li>
                     </ul>
                 </article>
-                
-            
             </div>
         </div>
     </section>
 
+    <section id="quiz" class="secao-quiz">
+    <div class="quiz-container">
+        
+        <!-- Cabeçalho + Barra de Progresso -->
+        <div class="quiz-header">
+            <div class="quiz-topo-info">
+                <span class="quiz-badge">Quiz Vocacional • SENAI Valinhos</span>
+                <span id="quiz-contador" class="quiz-contador">Pergunta 1 de 4</span>
+            </div>
+            <div class="barra-progresso-fundo">
+                <div id="barra-progresso" class="barra-progresso-fill" style="width: 25%;"></div>
+            </div>
+        </div>
+
+        <!-- Área das Perguntas (preenchida automaticamente pelo JS) -->
+        <div id="quiz-corpo" class="quiz-corpo">
+            <h3 id="quiz-pergunta" class="quiz-pergunta">Carregando pergunta...</h3>
+            <div id="quiz-opcoes" class="quiz-opcoes"></div>
+        </div>
+
+        <!-- Tela de Resultado (oculta até terminar) -->
+        <div id="quiz-resultado" class="quiz-resultado" style="display: none;">
+            <span class="resultado-selo">Seu Perfil Identificado</span>
+            <h3 id="resultado-titulo"></h3>
+            <p id="resultado-desc"></p>
+            
+            <div class="resultado-acoes">
+                <button id="btn-ver-carreiras" class="btn-quiz-primario">
+                    Ver Carreiras Compatíveis &uarr;
+                </button>
+                <button onclick="reiniciarQuiz()" class="btn-quiz-secundario">
+                    Refazer Quiz
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
     </main>
+    <script src="../js/carreiras.js"></script>
+    <br>
+    <footer>
+        <span>© 2026 SESI-SENAI. Todos os direitos reservados.</span>
+    </footer>
 </body>
-<br>
-<footer>
-    <span>© 2026 SESI-SENAI. Todos os direitos reservados.</span>
-</footer>
 </html>
             
