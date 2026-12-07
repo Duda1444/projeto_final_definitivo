@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 16px 48px;
+    background-color: #002b54;
+}
+
+.icone-livros {
+    font-size: 27px;
+}
+
+.btn,
+.voltar {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn {
+    padding: 10px 24px;
+    border-radius: 8px;
+}
+
+.sesi {
+    background-color: #e30613;
+}
+
+.senai {
+    background-color: #005ca9;
+}
+
+.voltar {
+    margin-left: 8px;
+    padding: 9px 18px;
+    border-radius: 8px;
+    background-color: #003b71;
+}
+
+.tag {
+    margin-left: auto;
+    padding: 8px 18px;
+    border-radius: 50px;
+    background-color: #003b71;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+main {
+    padding: 32px;
+}
+
+.disciplina {
+    margin-bottom: 24px;
+    padding: 24px;
+    border-left: 6px solid #1e3a8a;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.disciplina h2 {
+    color: #1e3a8a;
+}
+
+.areas-inferiores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.area-inferior {
+    flex: 220px;
+    padding: 16px;
+    border-top: 4px solid #facc15;
+    border-radius: 8px;
+    background-color: #eff6ff;
+    transition: transform 0.2s ease;
+}
+
+.area-inferior:hover {
+    transform: translateY(-6px);
+}
+
+.area-inferior h3,
+dt {
+    color: #1e40af;
+}
+
+.area-inferior p,
+.area-inferior dd {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+dt {
+    font-weight: bold;
+}
+
+footer {
+    padding: 32px;
+    text-align: center;
+    background-color: #1e3a8a;
+    color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .area-inferior {
+        transition: none;
+    }
+}
