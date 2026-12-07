@@ -23,8 +23,8 @@
             <p class="subtitulo">De Eletroeletrônica e Mecânica a Fabricação Industrial: veja como a Física e a Química conectam-se aos cursos do SENAI Valinhos e prepare-se desde já.</p>
             <div class="acoes-slogan">
                 <a href="#carreiras" class="btn-destaque">⬇️Ir para Carreiras⬇️</a>
-            </div>
-        </div>
+                <a href="#quiz" class="btn-ir-quiz">Fazer o Quiz Vocacional!</a>
+</div>
     </section>
         
         <section id="carreiras" class="secao-carreiras">
@@ -247,7 +247,7 @@
     <div class="quiz-container">
         
         <!-- Cabeçalho + Barra de Progresso -->
-        <div class="quiz-header">
+        <div id="quiz-header" class="quiz-header">
             <div class="quiz-topo-info">
                 <span class="quiz-badge">Quiz Vocacional • SENAI Valinhos</span>
                 <span id="quiz-contador" class="quiz-contador">Pergunta 1 de 4</span>
@@ -257,10 +257,34 @@
             </div>
         </div>
 
-        <!-- Área das Perguntas (preenchida automaticamente pelo JS) -->
+        <!-- Área das Perguntas (AQUI ENTRA O BLOCO DAS 5 OPÇÕES) -->
         <div id="quiz-corpo" class="quiz-corpo">
-            <h3 id="quiz-pergunta" class="quiz-pergunta">Carregando pergunta...</h3>
-            <div id="quiz-opcoes" class="quiz-opcoes"></div>
+            <h3 id="quiz-pergunta" class="quiz-pergunta">
+                1. Qual tipo de desafio mais chama sua atenção nas aulas?
+            </h3>
+            
+            <div id="quiz-opcoes" class="quiz-opcoes">
+                <button class="opcao-btn" onclick="registrarResposta('eletroeletronica')">
+                    <span class="opcao-letra">A</span>
+                    <span>Entender como circuitos elétricos, painéis e sistemas de energia funcionam</span>
+                </button>
+                <button class="opcao-btn" onclick="registrarResposta('mecanica')">
+                    <span class="opcao-letra">B</span>
+                    <span>Projetar peças, entender máquinas, engrenagens e estruturas</span>
+                </button>
+                <button class="opcao-btn" onclick="registrarResposta('automacao')">
+                    <span class="opcao-letra">C</span>
+                    <span>Programar robôs, sensores e linhas de produção automatizadas</span>
+                </button>
+                <button class="opcao-btn" onclick="registrarResposta('saude')">
+                    <span class="opcao-letra">D</span>
+                    <span>Cuidar da saúde humana, ergonomia e prevenção de acidentes</span>
+                </button>
+                <button class="opcao-btn" onclick="registrarResposta('ambiente')">
+                    <span class="opcao-letra">E</span>
+                    <span>Preservar a natureza, tratar água e reduzir impactos ambientais</span>
+                </button>
+            </div>
         </div>
 
         <!-- Tela de Resultado (oculta até terminar) -->
@@ -278,16 +302,16 @@
                 </button>
             </div>
         </div>
-
+    </div>
+    <div class="rodape-secao">
+        <a href="#topo" class="btn-topo">⬆ Voltar para o Início</a>
     </div>
 </section>
-
-    </main>
-    <script src="../js/carreiras.js"></script>
-    <br>
-    <footer>
-        <span>© 2026 SESI-SENAI. Todos os direitos reservados.</span>
-    </footer>
+</main>
+<script src="../js/carreiras.js"></script>
+<footer>
+    <span>© 2026 SESI-SENAI. Todos os direitos reservados.</span>
+</footer>
 </body>
 </html>
             
