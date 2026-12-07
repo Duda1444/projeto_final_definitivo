@@ -80,7 +80,8 @@ header a {
 
 
 #slogan.hero{
-    background-color: #003366;
+    background: linear-gradient(135deg, #003366 0%, #0f4c81 55%, #0284c7 100%);
+    color: #ffffff;
     color:white;
     padding: 40px 32px;
     border-radius:14px;
@@ -99,7 +100,7 @@ header a {
     font-weight: bold;
     text-transform: uppercase;
     letter-spacing:0.6px;
-    color:#67e8f9;
+    color:#60adb8;
 }
 
 
@@ -137,8 +138,8 @@ header a {
 
 .btn-destaque {
     display:inline-block;
-    background-color: #06b6d4;
-    color:#082f49;
+    background: linear-gradient(135deg, #003366 0%, #0f4c81 55%, #0284c7 100%);
+    color:#fcffff;
     font-weight:bold;
     text-decoration:none;
     padding: 12px 20px;
