@@ -1,13 +1,22 @@
 <!DOCTYPE html>
+<<<<<<< HEAD
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><Embed></Embed>estágios e Oportunidades | SENAI Valinhos</title>
+=======
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estágios - Portal Educacional</title>
+>>>>>>> main
     <link rel="stylesheet" href="../css/estagio.css">
 </head>
 <body>
 
+<<<<<<< HEAD
 <header class="topo-estagio">
     <span class="icone-livros">📚</span>
     <a href="../../index.html" class="btn sesi">SESI</a>
@@ -86,14 +95,110 @@
                 <li><a href="https://www.iel.org.br/" target="_blank" rel="noopener noreferrer" class="btn-secundario">Portal de Estágios IEL</a></li>
                 <li><a href="https://portal.ciee.org.br/" target="_blank" rel="noopener noreferrer" class="btn-secundario">Portal CIEE</a></li>
             </ul>
+=======
+    <header class="topo">
+        <a href="../index.html" class="logos">
+            <span class="icone-livros">📚</span>
+            <span class="badge-sesi">SESI</span>
+            <span class="badge-senai">SENAI</span>
+        </a>
+
+        <span class="portal-tag">PORTAL EDUCACIONAL • 2026</span>
+    </header>
+
+    <section class="banner">
+        <h1>Estágios Disponíveis</h1>
+        <p>Informações simples sobre como funciona o estágio e onde procurar vagas.</p>
+    </section>
+
+    <main class="conteudo">
+
+        <section class="bloco">
+            <h2>Tipos de Estágio</h2>
+
+            <article class="card">
+                <h3>Estágio Obrigatório</h3>
+                <p>Faz parte da carga horária do curso técnico e é necessário para concluir o curso.</p>
+            </article>
+
+            <article class="card">
+                <h3>Estágio Não Obrigatório</h3>
+                <p>É opcional para ganhar experiência na área. Costuma ter bolsa-auxílio e vale-transporte.</p>
+            </article>
+        </section>
+
+        <section class="bloco">
+            <h2>Requisitos e Documentos</h2>
+
+            <article class="card">
+                <p>Para fazer estágio pelo SENAI Valinhos, é preciso cumprir estes pontos:</p>
+                <ul class="lista">
+                    <li>Estar matriculado e frequentar as aulas normalmente no curso técnico ou de qualificação;</li>
+                    <li>Ter pelo menos 16 anos completos na data de início;</li>
+                    <li>Preencher o Plano de Atividades de Estágio da área do curso;</li>
+                    <li>Ter o Termo de Compromisso de Estágio (TCE) assinado pela empresa, pelo aluno e pela escola.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="bloco">
+            <h2>Onde Buscar Vagas</h2>
+
+            <article class="card">
+                <p>Sites oficiais para fazer cadastro e procurar vagas:</p>
+                <ul class="lista-botoes">
+                    <li><a href="https://www.sp.senai.br/" target="_blank" class="btn">Portal SENAI-SP</a></li>
+                    <li><a href="https://sne.iel.org.br/" target="_blank" class="btn">Estágios IEL</a></li>
+                    <li><a href="https://portal.ciee.org.br/" target="_blank" class="btn">Portal CIEE</a></li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="bloco">
+            <h2>Dica Rápida</h2>
+
+            <article class="card">
+                <p id="texto-dica">Clique no botão abaixo para ver uma dica sobre estágio.</p>
+                <button type="button" class="btn" onclick="mostrarDica()">Ver dica</button>
+            </article>
+>>>>>>> main
         </section>
 
     </main>
 
     <footer class="rodape">
+<<<<<<< HEAD
         <p>Guia de Estágios &bull; Projeto Acadêmico - SENAI Valinhos (SP)</p>
         <p><small>As vagas e convênios estão sujeitos à disponibilidade das empresas parceiras e regras da Lei do Estágio (Lei nº 11.788/2008).</small></p>
     </footer>
 
+=======
+        <p>Guia de Estágios • Portal Educacional SENAI Valinhos (SP)</p>
+    </footer>
+
+    <script>
+        const dicas = [
+            "O estagiário pode trabalhar no máximo 6 horas por dia (30 horas por semana).",
+            "Após 1 ano de estágio, você tem direito a 30 dias de férias remuneradas.",
+            "No estágio não obrigatório, a empresa deve pagar vale-transporte.",
+            "Não comece a trabalhar antes de assinar o Termo de Compromisso com a escola.",
+            "Colocar projetos feitos nas aulas do SENAI ajuda bastante no currículo.",
+            "Mantenha seu cadastro atualizado no CIEE e no IEL para ver vagas da região."
+        ];
+
+        let indiceAtual = -1;
+
+        function mostrarDica() {
+            let novoIndice;
+            do {
+                novoIndice = Math.floor(Math.random() * dicas.length);
+            } while (novoIndice === indiceAtual && dicas.length > 1);
+
+            indiceAtual = novoIndice;
+            document.getElementById("texto-dica").textContent = dicas[indiceAtual];
+        }
+    </script>
+
+>>>>>>> main
 </body>
 </html>
