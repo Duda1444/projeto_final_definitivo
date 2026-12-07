@@ -125,8 +125,8 @@ header a {
 
 .btn-ir-quiz {
     display: inline-block;
-    background:#0284c7;
-    color: #ffffff;
+   background: linear-gradient(135deg, #0284c7 0%, #0f4c81 55%, #003366 100%);
+    color:#fcffff;
     text-decoration: none;
     font-weight: bold;
     font-size: 0.95rem;
@@ -321,18 +321,7 @@ header a {
     margin: 0 auto 3.5rem auto;
 }
 
-.badge-secao {
-    display: inline-block;
-    background-color: #FFEDD5;
-    color: #C2410C;
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    padding: 0.35rem 0.9rem;
-    border-radius: 999px;
-    margin-bottom: 0.75rem;
-}
+
 
 .cabecalho-central h2 {
     font-size: 2.25rem;
@@ -366,7 +355,7 @@ header a {
 }
 
 .card-etapa:hover {
-    transform: translateY(-4px);
+    
     box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.08);
 }
 
@@ -443,10 +432,7 @@ header a {
     box-shadow: 0 15px 30px rgba(0, 51, 102, 0.25);
 }
 
-/* Topo e Barra de Progresso */
-.quiz-header {
-    margin-bottom: 2rem;
-}
+
 
 .quiz-topo-info {
     display: flex;
@@ -484,7 +470,6 @@ header a {
     transition: width 0.4s ease;
 }
 
-/* Pergunta e Botões de Opção */
 .quiz-pergunta {
     font-size: 1.35rem;
     margin-bottom: 1.5rem;
@@ -535,7 +520,7 @@ header a {
     color: #67e8f9;
 }
 
-/* Cartão de Resultado (Exatamente como no seu modelo) */
+
 .quiz-resultado {
     background-color: #f0f9ff;
     color: #0f172a;
