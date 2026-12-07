@@ -88,12 +88,48 @@
             </ul>
         </section>
 
+        <section class="secao">
+            <h3>Dica ou Curiosidade sobre Estágio</h3>
+            <p id="texto-dica-estagio">Clique no botão abaixo para ver uma dica ou curiosidade sobre estágios.</p>
+            <br>
+            <button type="button" id="btn-dica-estagio" class="btn-primario">
+                Mostrar dica / curiosidade
+            </button>
+        </section>
+
     </main>
 
     <footer class="rodape">
         <p>Guia de Estágios &bull; Projeto Acadêmico - SENAI Valinhos (SP)</p>
         <p><small>As vagas e convênios estão sujeitos à disponibilidade das empresas parceiras e regras da Lei do Estágio (Lei nº 11.788/2008).</small></p>
     </footer>
+    
+    <script>
+        const dicasECuriosidadesEstagio = [
+            "Pela Lei do Estágio (Lei nº 11.788/2008), a jornada não pode ultrapassar 6 horas diárias e 30 horas semanais para quem cursa ensino superior, educação profissional ou ensino médio regular.",
+            "Estagiário tem direito a recesso remunerado de 30 dias a cada 12 meses de estágio (ou proporcional se ficar menos tempo), preferencialmente nas férias escolares.",
+            "O estágio não cria vínculo empregatício se cumprir os requisitos da lei, mas o vale-transporte é obrigatório em estágios não obrigatórios.",
+            "Ter um termo de compromisso assinado pela instituição de ensino, pela parte concedente e pelo estudante é obrigatório antes de começar.",
+            "Em processos seletivos de estágio, explicar projetos práticos, trabalhos em equipe e o que você está aprendendo costuma contar mais do que experiência prévia.",
+            "Manter seu currículo atualizado com cursos, projetos escolares e habilidades técnicas facilita muito na hora de se candidatar em portais como o CIEE."
+        ];
 
+        const botaoDica = document.getElementById("btn-dica-estagio");
+        const textoDica = document.getElementById("texto-dica-estagio");
+        let ultimoIndice = -1;
+
+        botaoDica.addEventListener("click", () => {
+            let novoIndice = Math.floor(Math.random() * dicasECuriosidadesEstagio.length);
+
+            if (dicasECuriosidadesEstagio.length > 1) {
+                while (novoIndice === ultimoIndice) {
+                    novoIndice = Math.floor(Math.random() * dicasECuriosidadesEstagio.length);
+                }
+            }
+
+            ultimoIndice = novoIndice;
+            textoDica.textContent = dicasECuriosidadesEstagio[novoIndice];
+        });
+    </script>
 </body>
 </html>
