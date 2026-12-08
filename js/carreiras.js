@@ -1,5 +1,5 @@
 
-// BLOCO 1: BANCO DE DADOS DAS 5 ÁREAS
+
 const perguntas = [
     {
         texto: "1. Qual tipo de desafio mais chama sua atenção nas aulas?",
@@ -72,7 +72,6 @@ const resultados = {
 };
 
 
-// BLOCO 2: VARIÁVEIS DE CONTROLE
 let indiceAtual = 0;
 let ultimaAreaEscolhida = "eletroeletronica";
 let pontos = {
@@ -83,7 +82,6 @@ let pontos = {
     ambiente: 0
 };
 
-// BLOCO 3: FUNÇÕES DE LÓGICA
 
 function mostrarPergunta() {
     let perguntaAtual = perguntas[indiceAtual];
@@ -109,7 +107,6 @@ function mostrarPergunta() {
 }
 
 function registrarResposta(areaEscolhida) {
-    // Soma +1 ponto na área clicada e guarda qual foi a última escolhida
     pontos[areaEscolhida] = pontos[areaEscolhida] + 1;
     ultimaAreaEscolhida = areaEscolhida;
     indiceAtual = indiceAtual + 1;
@@ -125,7 +122,6 @@ function mostrarResultado() {
     let areaVencedora = ultimaAreaEscolhida;
     let maiorPontuacao = pontos[ultimaAreaEscolhida];
 
-    // Verifica se alguma outra área teve MAIS pontos que a última escolhida
     for (let area in pontos) {
         if (pontos[area] > maiorPontuacao) {
             maiorPontuacao = pontos[area];
