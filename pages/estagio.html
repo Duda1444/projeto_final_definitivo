@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,32 +7,26 @@
     <link rel="stylesheet" href="../css/estagio.css">
 </head>
 <body>
-
-    <header class="topo">
-        <a href="../index.html" class="logos">
-            <span class="icone-livros">📚</span>
-            <span class="badge-sesi">SESI</span>
-            <span class="badge-senai">SENAI</span>
-        </a>
-
-        <span class="portal-tag">PORTAL EDUCACIONAL • 2026</span>
+    <header class="topo-estagio">
+        <span class="icone-livros">📚</span>
+        <a href="../index.html" class="a sesi" id="sesi">SESI</a>
+        <a href="../index.html" class="a senai">SENAI</a>
+        <a href="../index.html" class="voltar">← Voltar ao Início</a>
+        <span class="tag">PORTAL EDUCACIONAL • 2026</span>
     </header>
 
     <section class="banner">
-        <h1>Estágios Disponíveis</h1>
-        <p>Informações simples sobre como funciona o estágio e onde procurar vagas.</p>
+        <h1>Conectando talentos a oportunidades de estágio.</h1>
+        <p>Encontre informações sobre vagas de estágio, empresas parceiras e oportunidades profissionais. Nosso portal reúne conteúdos importantes para ajudar os alunos do SENAI Valinhos a ingressarem no mercado de trabalho e desenvolverem suas carreiras.</p>
     </section>
 
     <main class="conteudo">
-
         <section class="bloco">
             <h2>Tipos de Estágio</h2>
-
             <article class="card">
                 <h3>Estágio Obrigatório</h3>
                 <p>Faz parte da carga horária do curso técnico e é necessário para concluir o curso.</p>
             </article>
-
             <article class="card">
                 <h3>Estágio Não Obrigatório</h3>
                 <p>É opcional para ganhar experiência na área. Costuma ter bolsa-auxílio e vale-transporte.</p>
@@ -41,7 +35,6 @@
 
         <section class="bloco">
             <h2>Requisitos e Documentos</h2>
-
             <article class="card">
                 <p>Para fazer estágio pelo SENAI Valinhos, é preciso cumprir estes pontos:</p>
                 <ul class="lista">
@@ -55,54 +48,20 @@
 
         <section class="bloco">
             <h2>Onde Buscar Vagas</h2>
-
             <article class="card">
                 <p>Sites oficiais para fazer cadastro e procurar vagas:</p>
                 <ul class="lista-botoes">
-                    <li><a href="https://www.sp.senai.br/" target="_blank" class="btn">Portal SENAI-SP</a></li>
-                    <li><a href="https://sne.iel.org.br/" target="_blank" class="btn">Estágios IEL</a></li>
-                    <li><a href="https://portal.ciee.org.br/" target="_blank" class="btn">Portal CIEE</a></li>
+                    <li><a href="https://www.sp.senai.br/" class="a">Portal SENAI-SP</a></li>
+                    <li><a href="https://sne.iel.org.br/" class="a">Estágios IEL</a></li>
+                    <li><a href="https://portal.ciee.org.br/" class="a">Portal CIEE</a></li>
                 </ul>
-            </article>
-        </section>
-
-        <section class="bloco">
-            <h2>Dica Rápida</h2>
-
-            <article class="card">
-                <p id="texto-dica">Clique no botão abaixo para ver uma dica sobre estágio.</p>
-                <button type="button" class="btn" onclick="mostrarDica()">Ver dica</button>
             </article>
         </section>
 
     </main>
 
-    <footer class="rodape">
-        <p>Guia de Estágios • Portal Educacional SENAI Valinhos (SP)</p>
-    </footer>
-
-    <script>
-        const dicas = [
-            "O estagiário pode trabalhar no máximo 6 horas por dia (30 horas por semana).",
-            "Após 1 ano de estágio, você tem direito a 30 dias de férias remuneradas.",
-            "No estágio não obrigatório, a empresa deve pagar vale-transporte.",
-            "Não comece a trabalhar antes de assinar o Termo de Compromisso com a escola.",
-            "Colocar projetos feitos nas aulas do SENAI ajuda bastante no currículo.",
-            "Mantenha seu cadastro atualizado no CIEE e no IEL para ver vagas da região."
-        ];
-
-        let indiceAtual = -1;
-
-        function mostrarDica() {
-            let novoIndice;
-            do {
-                novoIndice = Math.floor(Math.random() * dicas.length);
-            } while (novoIndice === indiceAtual && dicas.length > 1);
-
-            indiceAtual = novoIndice;
-            document.getElementById("texto-dica").textContent = dicas[indiceAtual];
-        }
-    </script>
-
+       <footer>
+            <span>© 2026 SESI-SENAI. Todos os direitos reservados.</span>
+        </footer>
 </body>
 </html>
