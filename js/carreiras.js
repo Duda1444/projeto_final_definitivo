@@ -1,6 +1,5 @@
-// ============================================================
+
 // BLOCO 1: BANCO DE DADOS DAS 5 ÁREAS
-// ============================================================
 const perguntas = [
     {
         texto: "1. Qual tipo de desafio mais chama sua atenção nas aulas?",
@@ -72,9 +71,8 @@ const resultados = {
     }
 };
 
-// ============================================================
+
 // BLOCO 2: VARIÁVEIS DE CONTROLE
-// ============================================================
 let indiceAtual = 0;
 let ultimaAreaEscolhida = "eletroeletronica";
 let pontos = {
@@ -85,9 +83,8 @@ let pontos = {
     ambiente: 0
 };
 
-// ============================================================
 // BLOCO 3: FUNÇÕES DE LÓGICA
-// ============================================================
+
 function mostrarPergunta() {
     let perguntaAtual = perguntas[indiceAtual];
     let totalPerguntas = perguntas.length;
