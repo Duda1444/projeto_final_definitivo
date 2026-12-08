@@ -90,7 +90,6 @@ function mostrarPergunta() {
     let totalPerguntas = perguntas.length;
 
     document.getElementById("quiz-contador").textContent = "Pergunta " + (indiceAtual + 1) + " de " + totalPerguntas;
-    document.getElementById("barra-progresso").style.width = (((indiceAtual + 1) / totalPerguntas) * 100) + "%";
     document.getElementById("quiz-pergunta").textContent = perguntaAtual.texto;
 
     let caixaOpcoes = document.getElementById("quiz-opcoes");
