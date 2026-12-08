@@ -63,7 +63,7 @@ main {
 .disciplina {
     margin-bottom: 24px;
     padding: 24px;
-    border-left: 6px solid #1e3a8a;
+    border-left: 6px #1e3a8a;
     border-radius: 8px;
     background-color: #ffffff;
 }
@@ -81,7 +81,7 @@ main {
 .area-inferior {
     flex: 220px;
     padding: 16px;
-    border-top: 4px solid #facc15;
+    border-top: 4px #facc15;
     border-radius: 8px;
     background-color: #eff6ff;
     transition: transform 0.2s ease;
@@ -111,10 +111,4 @@ footer {
     text-align: center;
     background-color: #1e3a8a;
     color: #ffffff;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .area-inferior {
-        transition: none;
-    }
 }
