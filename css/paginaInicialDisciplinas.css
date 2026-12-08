@@ -62,6 +62,20 @@ header a {
     letter-spacing: 1.2px;
 }
 
+.voltar {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 20px;
+    padding: 8px 14px;
+    border: 1px solid #ffffff;
+    border-radius: 6px;
+}
+
+.voltar:hover {
+    opacity: 0.8;
+}
+
 .banner {
     background-color: #005ca9;
     color: #ffffff;
