@@ -125,7 +125,7 @@ header a {
 
 .btn-ir-quiz {
     display: inline-block;
-   background: linear-gradient(135deg, #0284c7 0%, #0f4c81 55%, #003366 100%);
+    background: linear-gradient(135deg, #0284c7 0%, #0f4c81 55%, #003366 100%);
     color:#fcffff;
     text-decoration: none;
     font-weight: bold;
@@ -183,7 +183,6 @@ header a {
 .card-carreira{
     background-color: #ffffff;
     border: 1px solid #d1d5db;
-    border-top: 4px solid #1d315a;
     border-radius: 12px;
     padding: 20px;
     display: flex;
@@ -231,7 +230,7 @@ header a {
 }
 
 .card-materias p {
- display: flex;
+    display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap:10px;
@@ -345,7 +344,7 @@ header a {
 }
 
 .card-etapa {
-    background-color: #eef6f7;
+    background-color: #d0ecfd;
     border: 1px solid #E2E8F0;
     border-radius: 20px;
     padding: 2rem;
@@ -382,7 +381,7 @@ header a {
 .serie-etapa {
     font-size: 0.85rem;
     font-weight: 700;
-    color: #D95D39;
+    color: #1269b9;
     text-transform: uppercase;
     letter-spacing: 0.03em;
 }
@@ -395,7 +394,7 @@ header a {
 }
 
 .card-etapa p {
-    color: #475569;
+    color: #393a3b;
     font-size: 0.95rem;
     line-height: 1.5;
     margin-bottom: 1.5rem;
